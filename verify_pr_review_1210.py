@@ -1,5 +1,6 @@
 def calc_average(nums):
-    # 故意缺陷 1：未处理空列表导致 ZeroDivisionError
+    if not nums:
+        return 0.0
     return sum(nums) / len(nums)
 
 def parse_score(raw):
